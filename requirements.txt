@@ -1,0 +1,13 @@
+flask
+flask-cors
+python-dotenv
+PyPDF2
+pdfplumber
+requests
+huggingface-hub
+python-docx
+reportlab
+Werkzeug
+typing-extensions
+supabase
+gunicorn
